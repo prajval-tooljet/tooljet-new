@@ -1,0 +1,13 @@
+{
+  "id": "bdc59991-5eb1-4e0d-bcf4-6b0a866b9640",
+  "name": "new",
+  "type": "module",
+  "slug": "79f248d7-da10-4708-990f-772bd5df6508",
+  "isPublic": null,
+  "isMaintenanceOn": false,
+  "__loaded": true,
+  "aiGenerationMetadata": null,
+  "appBuilderMode": "visual",
+  "icon": "share",
+  "tooljetVersion": "3.21.32-beta-ee"
+}
