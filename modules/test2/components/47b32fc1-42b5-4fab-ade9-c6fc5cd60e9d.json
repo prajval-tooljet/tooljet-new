@@ -1,0 +1,141 @@
+{
+  "id": "47b32fc1-42b5-4fab-ade9-c6fc5cd60e9d",
+  "name": "textinput1",
+  "type": "TextInput",
+  "pageId": "a930800b-4b7c-41d4-9e0c-94e68b7fe902",
+  "parent": "23252e35-8caf-4b47-9c7e-a3e0c8f35358",
+  "properties": {
+    "value": {
+      "value": ""
+    },
+    "label": {
+      "value": "Label"
+    },
+    "placeholder": {
+      "value": "Enter your input"
+    },
+    "visibility": {
+      "value": "{{true}}"
+    },
+    "collapseWhenHidden": {
+      "value": "{{false}}"
+    },
+    "disabledState": {
+      "value": "{{false}}"
+    },
+    "loadingState": {
+      "value": "{{false}}"
+    },
+    "tooltip": {
+      "value": ""
+    },
+    "showClearBtn": {
+      "value": "{{false}}"
+    }
+  },
+  "general": {},
+  "styles": {
+    "textColor": {
+      "value": "var(--cc-primary-text)"
+    },
+    "placeholderTextColor": {
+      "value": "var(--cc-placeholder-text)"
+    },
+    "borderColor": {
+      "value": "var(--cc-default-border)"
+    },
+    "accentColor": {
+      "value": "var(--cc-primary-brand)"
+    },
+    "errTextColor": {
+      "value": "var(--cc-error-systemStatus)"
+    },
+    "borderRadius": {
+      "value": "{{6}}"
+    },
+    "backgroundColor": {
+      "value": "var(--cc-surface1-surface)"
+    },
+    "iconColor": {
+      "value": "var(--cc-default-icon)"
+    },
+    "direction": {
+      "value": "left"
+    },
+    "width": {
+      "value": "{{33}}"
+    },
+    "alignment": {
+      "value": "side"
+    },
+    "color": {
+      "value": "var(--cc-primary-text)"
+    },
+    "auto": {
+      "value": "{{true}}"
+    },
+    "padding": {
+      "value": "default"
+    },
+    "boxShadow": {
+      "value": "0px 0px 0px 0px #00000040"
+    },
+    "icon": {
+      "value": "IconHome2"
+    },
+    "iconVisibility": {
+      "value": false
+    },
+    "widthType": {
+      "value": "ofComponent"
+    }
+  },
+  "generalStyles": {},
+  "displayPreferences": {
+    "showOnDesktop": {
+      "value": "{{true}}"
+    },
+    "showOnMobile": {
+      "value": "{{false}}"
+    }
+  },
+  "validation": {
+    "mandatory": {
+      "value": "{{false}}"
+    },
+    "regex": {
+      "value": ""
+    },
+    "minLength": {
+      "value": ""
+    },
+    "maxLength": {
+      "value": ""
+    },
+    "customRule": {
+      "value": ""
+    }
+  },
+  "layouts": [
+    {
+      "id": "6c33df38-0ed3-4736-a51d-fc8e7e06a7bc",
+      "type": "desktop",
+      "top": 90,
+      "left": 17,
+      "width": 11,
+      "height": 40,
+      "componentId": "47b32fc1-42b5-4fab-ade9-c6fc5cd60e9d",
+      "dimensionUnit": "count"
+    },
+    {
+      "id": "1e3c11ca-eb92-4715-9621-0bd9e5876df6",
+      "type": "mobile",
+      "top": 90,
+      "left": 17,
+      "width": 11,
+      "height": 40,
+      "componentId": "47b32fc1-42b5-4fab-ade9-c6fc5cd60e9d",
+      "dimensionUnit": "count"
+    }
+  ]
+}

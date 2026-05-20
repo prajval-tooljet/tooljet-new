@@ -1,0 +1,13 @@
+{
+  "id": "10898d7d-559c-4897-85f4-79213bd9b389",
+  "name": "test2",
+  "type": "module",
+  "slug": "4454ffa8-d3d7-4d10-87e0-b79a0bcce6bd",
+  "isPublic": null,
+  "isMaintenanceOn": false,
+  "__loaded": true,
+  "aiGenerationMetadata": null,
+  "appBuilderMode": "visual",
+  "icon": "shield",
+  "tooljetVersion": "3.21.32-beta-ee"
+}
