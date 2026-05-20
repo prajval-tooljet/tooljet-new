@@ -1,0 +1,26 @@
+{
+  "id": "c00258db-699f-4019-8a2f-b0865f1868d1",
+  "definition": {},
+  "globalSettings": {
+    "appInMaintenance": false,
+    "canvasMaxWidth": 100,
+    "canvasMaxWidthType": "%",
+    "canvasMaxHeight": 2400,
+    "canvasBackgroundColor": "var(--cc-appBackground-surface)",
+    "backgroundFxQuery": "",
+    "appMode": "light"
+  },
+  "pageSettings": {},
+  "showViewerNavigation": false,
+  "homePageId": "a930800b-4b7c-41d4-9e0c-94e68b7fe902",
+  "versionType": "branch",
+  "appId": "10898d7d-559c-4897-85f4-79213bd9b389",
+  "promotedFrom": null,
+  "status": "DRAFT",
+  "description": null,
+  "publishedAt": null,
+  "releasedAt": null,
+  "isStub": false,
+  "moduleReferenceId": "288200da-3ef4-4b71-bf10-ae8a0dd24ac4",
+  "sourceTag": null
+}
