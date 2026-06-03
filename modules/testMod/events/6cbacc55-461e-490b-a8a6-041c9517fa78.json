@@ -1,0 +1,15 @@
+{
+  "id": "6cbacc55-461e-490b-a8a6-041c9517fa78",
+  "name": "Event #1",
+  "index": 0,
+  "event": {
+    "eventId": "onRowClicked",
+    "message": "Row clicked",
+    "actionId": "show-alert",
+    "alertType": "info",
+    "component": "table1"
+  },
+  "sourceId": "70e85a78-6e42-4f59-8f81-89115812e868",
+  "target": "component",
+  "appVersionId": "7495e87f-19c5-44dd-8d18-856d5b4f2f54"
+}

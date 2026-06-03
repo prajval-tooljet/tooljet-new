@@ -1,0 +1,15 @@
+{
+  "id": "5842b13f-bf7c-4b83-9a44-ca13d1401e56",
+  "name": "Event #1",
+  "index": 0,
+  "event": {
+    "ref": "Action0",
+    "eventId": "onClick",
+    "message": "Action button",
+    "actionId": "show-alert",
+    "alertType": "info"
+  },
+  "sourceId": "70e85a78-6e42-4f59-8f81-89115812e868",
+  "target": "table_action",
+  "appVersionId": "7495e87f-19c5-44dd-8d18-856d5b4f2f54"
+}

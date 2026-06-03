@@ -1,0 +1,13 @@
+{
+  "id": "6739568c-8b20-417a-b7d8-987001dcf917",
+  "name": "testMod",
+  "type": "module",
+  "slug": "f668f7fe-7b7d-4963-a776-9008d1021fa5",
+  "isPublic": null,
+  "isMaintenanceOn": false,
+  "__loaded": true,
+  "aiGenerationMetadata": null,
+  "appBuilderMode": "visual",
+  "icon": "share",
+  "tooljetVersion": "3.21.38-beta-ee"
+}
